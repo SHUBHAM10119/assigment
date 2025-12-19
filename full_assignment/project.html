@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Project Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="dashboard.html" class="logo"><span>DEEP</span> THOUGHT</a>
+        <div class="nav-icons">
+             <a href="dashboard.html" style="text-decoration:none; color:black; font-size:14px; display:flex; align-items:center;">Back to Dashboard</a>
+            <div class="nav-item"></div>
+        </div>
+    </header>
+
+    <div class="journey-board" id="journeyBoard">
+        <div class="jb-header" onclick="toggleJourneyBoard()">
+            <span>Journey Board</span>
+            <span id="jb-arrow">&larr;</span>
+        </div>
+        <div class="jb-content">
+            <ul>
+                <li>Explore the world of management</li>
+                <li>Technical Project Management</li>
+                <li>Threadbuild</li>
+                <li>Structure your pointers</li>
+                <li>4SA Method</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="content-area" id="mainContent">
+        
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+            <h1 style="color: var(--primary-color);">Technical Project Management</h1>
+            <button class="btn-primary">Submit Task</button>
+        </div>
+
+        <div style="background: #E9ECEF; padding: 25px; border-radius: 8px; margin-top: 20px;">
+            <h3 style="margin-top:0;">Explore the world of management</h3>
+            <p style="margin-bottom:0; font-size: 15px;">
+                As a project manager, you play an important role in leading a project through initiation, planning, execution, monitoring, controlling and completion.
+            </p>
+        </div>
+
+        <div class="assets-grid" id="assetsContainer">
+            </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
